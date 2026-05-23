@@ -1,0 +1,1269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>June Trip · Manali → Jispa · the final plan</title>
+<meta name="description" content="June Trip — final plan, May 30 → Jun 6, 2026. Manali, Sissu, Keylong, Jispa via Atal Tunnel. Naggar + Sethan + Trilokinath detours. Hidden gems, stays, food, weather." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    /* Brand (Airbnb-inspired) */
+    --primary: #ff385c;
+    --primary-active: #e00b41;
+    --primary-soft: #ffe5eb;
+
+    /* Plan accent */
+    --lahaul: #6d4c97;        /* The Lahauli purple — Manali→Jispa */
+    --lahaul-soft: #f0e9fa;
+
+    /* Surface */
+    --canvas: #ffffff;
+    --surface-soft: #f7f7f7;
+    --surface-strong: #f2f2f2;
+    --hairline: #dddddd;
+    --hairline-soft: #ebebeb;
+
+    /* Ink */
+    --ink: #222222;
+    --body: #3f3f3f;
+    --muted: #6a6a6a;
+    --muted-soft: #929292;
+
+    /* Semantic */
+    --warn: #c13515;
+    --warn-bg: #fff4ef;
+    --ok: #1f7a3a;
+    --ok-bg: #ecf7ef;
+    --info: #1e5fc1;
+    --info-bg: #eaf2fd;
+
+    /* Spacing */
+    --s-xxs: 2px; --s-xs: 4px; --s-sm: 8px; --s-md: 12px;
+    --s-base: 16px; --s-lg: 24px; --s-xl: 32px; --s-xxl: 48px;
+    --s-section: 64px;
+
+    --r-xs: 4px; --r-sm: 8px; --r-md: 14px; --r-lg: 20px; --r-xl: 32px; --r-full: 9999px;
+
+    --sans: 'Inter', 'Airbnb Cereal VF', -apple-system, system-ui, Roboto, "Helvetica Neue", sans-serif;
+    --elev: rgba(0,0,0,0.02) 0 0 0 1px, rgba(0,0,0,0.04) 0 2px 6px 0, rgba(0,0,0,0.10) 0 4px 8px 0;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; overflow-x: hidden; }
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--canvas);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: -0.005em;
+    text-rendering: optimizeLegibility;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--ink); }
+
+  /* Top nav */
+  .top-nav {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--canvas);
+    border-bottom: 1px solid var(--hairline);
+    height: 72px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 0 var(--s-lg);
+  }
+  .brand {
+    display: flex; align-items: center; gap: var(--s-sm);
+    font-weight: 700; font-size: 18px;
+    color: var(--primary);
+    text-decoration: none;
+    letter-spacing: -0.02em;
+  }
+  .brand svg { width: 28px; height: 28px; }
+  .nav-tabs {
+    display: flex; gap: var(--s-xl);
+    list-style: none; margin: 0; padding: 0;
+  }
+  .nav-tabs a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--muted);
+    padding: var(--s-sm) 0;
+    border-bottom: 2px solid transparent;
+    transition: color .15s, border-color .15s;
+    white-space: nowrap;
+  }
+  .nav-tabs a:hover { color: var(--ink); }
+  .nav-tabs a.active { color: var(--ink); border-bottom-color: var(--ink); }
+  .nav-cta {
+    justify-self: end;
+    display: flex; align-items: center; gap: var(--s-md);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .nav-cta strong { color: var(--ink); font-weight: 600; }
+  @media (max-width: 880px) {
+    .top-nav { grid-template-columns: auto 1fr; padding: 0 var(--s-md); height: 64px; }
+    .nav-cta { display: none; }
+    .nav-tabs {
+      gap: var(--s-base);
+      overflow-x: auto; scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch; scrollbar-width: none;
+      margin-left: var(--s-base); padding-right: var(--s-base);
+    }
+    .nav-tabs::-webkit-scrollbar { display: none; }
+    .nav-tabs a { scroll-snap-align: start; font-size: 14px; padding: var(--s-md) 0; }
+    html { scroll-padding-top: 72px; }
+  }
+
+  /* Layout */
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 var(--s-lg); }
+  @media (max-width: 600px) { .wrap { padding: 0 var(--s-base); } }
+  section { padding: var(--s-section) 0; }
+  @media (max-width: 600px) { section { padding: var(--s-xxl) 0; } }
+
+  h1, h2, h3, h4 { margin: 0; font-weight: 600; color: var(--ink); letter-spacing: -0.02em; }
+  h1 { font-size: clamp(34px, 6.5vw, 64px); line-height: 1.02; font-weight: 700; letter-spacing: -0.035em; }
+  h2 { font-size: clamp(24px, 3.5vw, 36px); line-height: 1.15; font-weight: 700; letter-spacing: -0.025em; }
+  h3 { font-size: 21px; line-height: 1.2; font-weight: 700; }
+  h4 { font-size: 16px; font-weight: 600; }
+  p { color: var(--body); margin: 0 0 var(--s-base) 0; }
+  .lead { font-size: 18px; color: var(--body); line-height: 1.55; }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 11px; font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--lahaul);
+    padding: var(--s-xs) 0;
+  }
+
+  /* Hero */
+  .hero {
+    padding: var(--s-section) 0 var(--s-xl);
+    border-bottom: 1px solid var(--hairline-soft);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--s-xxl);
+    align-items: center;
+  }
+  @media (max-width: 880px) { .hero-grid { grid-template-columns: 1fr; gap: var(--s-xl); } }
+  .hero h1 .accent { color: var(--lahaul); }
+  .hero-meta {
+    display: flex; gap: var(--s-lg); flex-wrap: wrap;
+    margin-top: var(--s-lg);
+    font-size: 14px; color: var(--muted);
+  }
+  .hero-meta b { display: block; color: var(--ink); font-size: 18px; font-weight: 700; }
+
+  .date-strip {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: var(--s-xs);
+    margin-top: var(--s-xl);
+    padding: var(--s-base);
+    background: var(--surface-soft);
+    border-radius: var(--r-md);
+  }
+  .date-cell {
+    text-align: center;
+    padding: var(--s-sm) var(--s-xs);
+    background: var(--canvas);
+    border-radius: var(--r-sm);
+    font-size: 11px;
+  }
+  .date-cell .dow { font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-size: 9px; }
+  .date-cell .dnum { font-size: 18px; font-weight: 700; color: var(--ink); margin-top: 2px; }
+  .date-cell.start, .date-cell.end { background: var(--ink); color: var(--canvas); }
+  .date-cell.start .dow, .date-cell.start .dnum,
+  .date-cell.end .dow, .date-cell.end .dnum { color: var(--canvas); }
+
+  .hero-collage {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: var(--s-sm);
+    aspect-ratio: 1 / 1;
+  }
+  .hero-collage > div {
+    border-radius: var(--r-md);
+    background-size: cover; background-position: center;
+    background-color: var(--surface-strong);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-collage > div::after {
+    content: attr(data-label);
+    position: absolute; left: var(--s-md); bottom: var(--s-md);
+    background: rgba(255,255,255,0.92);
+    color: var(--ink);
+    font-size: 11px; font-weight: 700;
+    padding: 4px 10px; border-radius: var(--r-full);
+    letter-spacing: 0.02em;
+  }
+
+  /* Route pills */
+  .plan-route {
+    margin-top: var(--s-lg);
+    font-size: 14px; color: var(--muted);
+    display: flex; flex-wrap: wrap; gap: var(--s-sm); align-items: center;
+  }
+  .plan-route .pill {
+    display: inline-flex; align-items: center; gap: var(--s-xs);
+    padding: var(--s-xs) var(--s-md);
+    background: var(--canvas);
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-full);
+    font-size: 13px; font-weight: 600; color: var(--ink);
+  }
+  .plan-route .arrow { color: var(--muted-soft); }
+
+  /* Ratings */
+  .ratings {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--s-md);
+    margin-top: var(--s-lg);
+  }
+  @media (max-width: 600px) { .ratings { grid-template-columns: 1fr 1fr; } }
+  .rating {
+    background: var(--surface-soft);
+    border: 1px solid var(--hairline-soft);
+    border-radius: var(--r-md);
+    padding: var(--s-base);
+    position: relative;
+  }
+  .rating .k {
+    font-size: 11px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+  .rating .v {
+    font-size: 40px; font-weight: 700;
+    color: var(--ink); margin-top: 6px;
+    line-height: 1; letter-spacing: -0.04em;
+    font-feature-settings: "tnum" 1;
+  }
+  .rating .v small { font-size: 14px; color: var(--muted); font-weight: 500; margin-left: 2px; letter-spacing: 0; }
+  .rating .rmeter { margin-top: 12px; display: flex; gap: 4px; }
+  .rating .rmeter span { flex: 1; height: 5px; background: var(--hairline); border-radius: var(--r-full); }
+  .rating .rmeter span.on { background: var(--ink); }
+  .rating[data-tone="good"] .v { color: var(--ok); }
+  .rating[data-tone="good"] .rmeter span.on { background: var(--ok); }
+  .rating[data-tone="hot"] .v { color: var(--primary); }
+  .rating[data-tone="hot"] .rmeter span.on { background: var(--primary); }
+  .rating[data-tone="lahaul"] .v { color: var(--lahaul); }
+  .rating[data-tone="lahaul"] .rmeter span.on { background: var(--lahaul); }
+
+  /* Photo strip */
+  .photo-strip {
+    display: flex; gap: var(--s-md);
+    overflow-x: auto; scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: var(--s-sm);
+    margin-left: calc(var(--s-lg) * -1);
+    margin-right: calc(var(--s-lg) * -1);
+    margin-top: var(--s-xl);
+    padding-left: var(--s-lg);
+    padding-right: var(--s-lg);
+    scrollbar-width: thin;
+  }
+  @media (max-width: 600px) {
+    .photo-strip {
+      margin-left: calc(var(--s-base) * -1);
+      margin-right: calc(var(--s-base) * -1);
+      padding-left: var(--s-base);
+      padding-right: var(--s-base);
+    }
+  }
+  .photo-strip::-webkit-scrollbar { height: 6px; }
+  .photo-strip::-webkit-scrollbar-thumb { background: var(--hairline); border-radius: 3px; }
+  .photo-strip > figure {
+    flex: 0 0 auto; margin: 0; width: 320px; scroll-snap-align: start;
+  }
+  .photo-strip > figure .ph {
+    width: 100%; aspect-ratio: 4 / 3;
+    background-size: cover; background-position: center;
+    background-color: var(--surface-strong);
+    border-radius: var(--r-md);
+  }
+  .photo-strip > figure figcaption {
+    font-size: 13px; color: var(--muted);
+    margin-top: var(--s-sm);
+  }
+  @media (max-width: 600px) { .photo-strip > figure { width: 260px; } }
+
+  /* Two-column body */
+  .plan-body {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: var(--s-xxl);
+    margin-top: var(--s-xl);
+  }
+  @media (max-width: 880px) { .plan-body { grid-template-columns: 1fr; gap: var(--s-xl); } }
+
+  .itin {
+    background: var(--canvas);
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-md);
+    padding: var(--s-lg);
+  }
+  .itin h3 { margin-bottom: var(--s-md); }
+  .itin-list { list-style: none; padding: 0; margin: 0; }
+  .itin-list li {
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    gap: var(--s-md);
+    padding: var(--s-base) 0;
+    border-top: 1px solid var(--hairline-soft);
+    align-items: start;
+  }
+  .itin-list li:first-child { border-top: none; padding-top: 0; }
+  .itin-list .day {
+    font-size: 12px; font-weight: 700; color: var(--muted);
+    text-transform: uppercase; letter-spacing: 0.06em;
+  }
+  .itin-list .day b { display: block; color: var(--ink); font-size: 16px; margin-top: 2px; letter-spacing: -0.01em; }
+  .itin-list .what { font-size: 14px; color: var(--body); line-height: 1.5; }
+  .itin-list .what b { color: var(--ink); display: block; font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+  .itin-list .alt {
+    font-size: 11px; color: var(--muted);
+    background: var(--surface-soft);
+    padding: 4px 8px; border-radius: var(--r-full);
+    white-space: nowrap; font-weight: 600;
+  }
+  .itin-list .alt.h { color: var(--lahaul); background: var(--lahaul-soft); }
+  @media (max-width: 480px) {
+    .itin-list li { grid-template-columns: 64px 1fr; }
+    .itin-list .alt { grid-column: 1 / -1; justify-self: start; margin-top: 4px; }
+  }
+
+  /* Altitude profile */
+  .alt-profile {
+    margin-top: var(--s-base);
+    padding: var(--s-base);
+    background: var(--surface-soft);
+    border-radius: var(--r-sm);
+  }
+  .alt-profile .alt-row {
+    display: grid;
+    grid-template-columns: 100px 1fr 50px;
+    gap: var(--s-sm);
+    font-size: 11px;
+    align-items: center;
+    margin-bottom: 4px;
+  }
+  .alt-profile .alt-row .label { color: var(--muted); font-weight: 600; }
+  .alt-profile .alt-row .bar { height: 8px; background: var(--hairline-soft); border-radius: var(--r-full); position: relative; overflow: hidden; }
+  .alt-profile .alt-row .bar > span { display: block; height: 100%; background: var(--lahaul); border-radius: var(--r-full); }
+  .alt-profile .alt-row .v { font-weight: 700; color: var(--ink); text-align: right; }
+
+  /* Info cards */
+  .info-stack { display: flex; flex-direction: column; gap: var(--s-base); }
+  .info-card {
+    background: var(--canvas);
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-md);
+    padding: var(--s-lg);
+  }
+  .info-card h4 {
+    font-size: 14px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: var(--s-md);
+  }
+  .info-card .kv {
+    display: flex; justify-content: space-between;
+    padding: var(--s-sm) 0;
+    border-top: 1px solid var(--hairline-soft);
+    font-size: 14px;
+    gap: var(--s-md);
+  }
+  .info-card .kv:first-of-type { border-top: none; padding-top: 0; }
+  .info-card .kv .k { color: var(--muted); }
+  .info-card .kv .v { font-weight: 600; color: var(--ink); text-align: right; }
+  .info-card .total {
+    display: flex; justify-content: space-between;
+    margin-top: var(--s-md); padding-top: var(--s-md);
+    border-top: 2px solid var(--ink);
+    font-weight: 700;
+    align-items: baseline;
+  }
+  .info-card .total .v { font-size: 22px; color: var(--ink); }
+  .info-card .total .k { font-size: 14px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; }
+
+  /* Weather tile */
+  .weather-tile {
+    background: linear-gradient(135deg, var(--lahaul-soft), var(--surface-soft));
+    padding: var(--s-lg);
+    border-radius: var(--r-md);
+  }
+  .weather-tile .big {
+    font-size: 36px; font-weight: 700; line-height: 1; letter-spacing: -0.03em;
+    color: var(--ink);
+  }
+  .weather-tile .big span { color: var(--muted); font-weight: 500; }
+  .weather-tile .sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .weather-tile .row {
+    display: flex; gap: var(--s-md); flex-wrap: wrap;
+    margin-top: var(--s-md);
+    font-size: 12px;
+  }
+  .weather-tile .row > div {
+    background: rgba(255,255,255,0.7);
+    padding: 4px 10px; border-radius: var(--r-full); font-weight: 600; color: var(--ink);
+  }
+
+  /* Callouts */
+  .callout {
+    padding: var(--s-base) var(--s-lg);
+    border-left: 4px solid var(--info);
+    background: var(--info-bg);
+    border-radius: 0 var(--r-sm) var(--r-sm) 0;
+    font-size: 14px;
+    color: var(--body);
+    margin: var(--s-base) 0;
+    line-height: 1.55;
+  }
+  .callout.warn { border-color: var(--warn); background: var(--warn-bg); color: var(--body); }
+  .callout.warn b { color: var(--warn); }
+  .callout.ok { border-color: var(--ok); background: var(--ok-bg); color: var(--body); }
+  .callout b { color: var(--ink); }
+  .callout.lahaul { border-color: var(--lahaul); background: var(--lahaul-soft); }
+  .callout.lahaul b { color: var(--lahaul); }
+
+  /* Chips */
+  .remember {
+    background: var(--canvas);
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-md);
+    padding: var(--s-lg);
+  }
+  .remember h4 {
+    font-size: 14px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: var(--s-md);
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: var(--s-sm); }
+  .chip {
+    display: inline-flex; align-items: center; gap: var(--s-xs);
+    background: var(--surface-soft);
+    border-radius: var(--r-full);
+    padding: 6px 14px;
+    font-size: 13px;
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .chip .em { font-size: 14px; }
+
+  /* Gem grid */
+  .gem-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--s-lg);
+    margin-top: var(--s-lg);
+  }
+  @media (max-width: 880px) { .gem-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) { .gem-grid { grid-template-columns: 1fr; } }
+  .gem {
+    background: var(--canvas);
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-md);
+    overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .gem .ph {
+    aspect-ratio: 16 / 10;
+    background-size: cover; background-position: center;
+    background-color: var(--surface-strong);
+  }
+  .gem .body { padding: var(--s-base) var(--s-lg) var(--s-lg); }
+  .gem .body h4 { font-size: 18px; font-weight: 700; margin-bottom: var(--s-xs); }
+  .gem .body .tag {
+    font-size: 11px; font-weight: 700; color: var(--lahaul);
+    text-transform: uppercase; letter-spacing: 0.06em;
+  }
+  .gem .body p { margin: var(--s-sm) 0 0; font-size: 14px; color: var(--body); line-height: 1.5; }
+
+  /* Stays grid */
+  .stay-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--s-lg);
+    margin-top: var(--s-lg);
+  }
+  @media (max-width: 720px) { .stay-grid { grid-template-columns: 1fr; } }
+  .stay {
+    background: var(--canvas);
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-md);
+    padding: var(--s-lg);
+  }
+  .stay h4 {
+    font-size: 16px; font-weight: 700;
+    display: flex; align-items: center; gap: var(--s-sm);
+    margin-bottom: var(--s-xs);
+  }
+  .stay h4 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lahaul); }
+  .stay .loc { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .stay .picks { margin-top: var(--s-md); display: flex; flex-direction: column; gap: var(--s-sm); }
+  .stay .pick {
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    gap: var(--s-sm);
+    padding: var(--s-sm) 0;
+    border-top: 1px solid var(--hairline-soft);
+    font-size: 13px;
+    align-items: baseline;
+  }
+  .stay .pick:first-of-type { border-top: none; }
+  .stay .pick .tier { color: var(--muted); font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .stay .pick .name { color: var(--ink); font-weight: 600; }
+  .stay .pick .price { color: var(--muted); white-space: nowrap; font-size: 12px; }
+
+  /* Food cards */
+  .food-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--s-md);
+    margin-top: var(--s-lg);
+  }
+  @media (max-width: 1024px) { .food-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 720px) { .food-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 480px) { .food-grid { grid-template-columns: 1fr; } }
+  .food {
+    background: var(--canvas);
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-md);
+    overflow: hidden;
+  }
+  .food .ph {
+    aspect-ratio: 4 / 3;
+    background-size: cover; background-position: center;
+    background-color: var(--surface-strong);
+  }
+  .food .body { padding: var(--s-md) var(--s-base) var(--s-base); }
+  .food .body h4 { font-size: 15px; font-weight: 700; }
+  .food .body .tag {
+    font-size: 10px; font-weight: 700; color: var(--lahaul);
+    text-transform: uppercase; letter-spacing: 0.08em;
+    margin-top: 2px;
+  }
+  .food .body p { margin: var(--s-xs) 0 0; font-size: 13px; color: var(--body); line-height: 1.45; }
+
+  /* Date weather grid */
+  .wx-grid {
+    margin-top: var(--s-lg);
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: var(--s-xs);
+    background: var(--surface-soft);
+    padding: var(--s-base);
+    border-radius: var(--r-md);
+  }
+  @media (max-width: 880px) { .wx-grid { grid-template-columns: repeat(4, 1fr); } }
+  @media (max-width: 480px) { .wx-grid { grid-template-columns: repeat(2, 1fr); } }
+  .wx-cell {
+    background: var(--canvas);
+    border-radius: var(--r-sm);
+    padding: var(--s-md) var(--s-sm);
+    text-align: center;
+    font-size: 11px;
+  }
+  .wx-cell .dow { font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-size: 9px; }
+  .wx-cell .date { font-size: 16px; font-weight: 700; color: var(--ink); margin: 2px 0 6px; letter-spacing: -0.01em; }
+  .wx-cell .emoji { font-size: 18px; margin: 4px 0; }
+  .wx-cell .temps { font-size: 12px; font-weight: 600; color: var(--ink); margin-top: 2px; }
+  .wx-cell .temps .lo { color: var(--info); }
+  .wx-cell .rain { font-size: 10px; color: var(--muted); margin-top: 4px; }
+  .wx-cell .loc { font-size: 10px; color: var(--muted); margin-top: 4px; font-weight: 600; }
+  .wx-cell[data-rain="dry"] { border-left: 3px solid var(--ok); }
+  .wx-cell[data-rain="mid"] { border-left: 3px solid var(--info); }
+  .wx-cell[data-rain="wet"] { border-left: 3px solid var(--warn); }
+
+  /* Section heads */
+  .section-head {
+    text-align: left;
+    margin-bottom: var(--s-lg);
+  }
+  .section-head .lead { max-width: 760px; }
+
+  /* Plan card big stats row */
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--s-md);
+    margin-top: var(--s-xl);
+    padding: var(--s-lg);
+    background: var(--lahaul-soft);
+    border-radius: var(--r-md);
+  }
+  @media (max-width: 600px) { .stat-row { grid-template-columns: 1fr 1fr; } }
+  .stat-row .stat { text-align: center; }
+  .stat-row .stat .k { font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+  .stat-row .stat .v { font-size: 26px; font-weight: 700; color: var(--lahaul); margin-top: 4px; letter-spacing: -0.025em; }
+  .stat-row .stat .v small { font-size: 12px; color: var(--muted); font-weight: 500; letter-spacing: 0; }
+
+  /* Footer */
+  footer {
+    padding: var(--s-xxl) 0;
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+    border-top: 1px solid var(--hairline);
+  }
+  footer .easter { margin-top: var(--s-md); font-size: 11px; color: var(--muted-soft); }
+  footer .credit {
+    margin: var(--s-md) auto 0;
+    max-width: 540px;
+    font-size: 10px;
+    color: var(--muted-soft);
+    line-height: 1.55;
+    font-style: italic;
+    letter-spacing: 0.01em;
+  }
+  footer .credit b { color: var(--muted); font-style: normal; font-weight: 600; }
+
+  /* Lahaul accent panel for "the final plan" identifier */
+  .final-tag {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: var(--lahaul);
+    color: white;
+    font-size: 11px; font-weight: 700;
+    padding: 5px 12px;
+    border-radius: var(--r-full);
+    text-transform: uppercase; letter-spacing: 0.08em;
+    margin-bottom: var(--s-base);
+  }
+  .final-tag .pulse {
+    width: 6px; height: 6px; border-radius: 50%; background: white;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  /* Fallback for failed images */
+  .ph-fallback {
+    background: linear-gradient(135deg, #f2f2f2 25%, #e5e5e5 50%, #f2f2f2 75%);
+    background-size: 20px 20px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     TOP NAV
+     ============================================================ -->
+<nav class="top-nav">
+  <a class="brand" href="#top">
+    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M16 3 L26 28 L16 22 L6 28 Z" fill="#ff385c"/>
+    </svg>
+    June Trip
+  </a>
+  <ul class="nav-tabs" role="tablist">
+    <li><a href="#overview" class="active">Overview</a></li>
+    <li><a href="#itinerary">Itinerary</a></li>
+    <li><a href="#hidden">Hidden gems</a></li>
+    <li><a href="#stays">Stays</a></li>
+    <li><a href="#food">Food</a></li>
+    <li><a href="#weather">Weather</a></li>
+  </ul>
+  <div class="nav-cta">
+    <span>May 30 → Jun 6</span>
+    <strong>· 2 travelers <span style="color:var(--muted); font-weight:500;">(1 real, 1 fake)</span></strong>
+  </div>
+</nav>
+
+<a id="top"></a>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="final-tag"><span class="pulse"></span>The final plan</div>
+        <span class="eyebrow">Saturday, May 30 → Saturday, June 6 · 2026</span>
+        <h1>Manali → Jispa.<br />Slow days,<br /><span class="accent">small valley.</span></h1>
+        <p class="lead">Overnight Volvo to Manali, a Royal Enfield for the week, and a deliberately unhurried ride up the Lahaul side via the <b>Atal Tunnel</b>. <b>Sissu, Keylong, Jispa</b> — the three classic stops, plus the detours most people skip: <b>Naggar</b> (Roerich Gallery + castle), <b>Sethan</b> (Tibetan village above Manali), <b>Gondhla Fort</b>, the 12<sup>th</sup>-century <b>Kardang Monastery</b>, and the ancient <b>Trilokinath Temple</b> in Pattan valley. The trip Rajesh actually shows up for.</p>
+
+        <div class="hero-meta">
+          <div><b>7 nights</b>away</div>
+          <div><b>2 people</b>1 real, 1 fake</div>
+          <div><b>~₹33k</b>per person, lean</div>
+          <div><b>Home by Jun 6</b>evening, BLR</div>
+        </div>
+
+        <div class="date-strip" aria-label="Trip dates">
+          <div class="date-cell start"><div class="dow">Sat</div><div class="dnum">30</div></div>
+          <div class="date-cell"><div class="dow">Sun</div><div class="dnum">31</div></div>
+          <div class="date-cell"><div class="dow">Mon</div><div class="dnum">1</div></div>
+          <div class="date-cell"><div class="dow">Tue</div><div class="dnum">2</div></div>
+          <div class="date-cell"><div class="dow">Wed</div><div class="dnum">3</div></div>
+          <div class="date-cell"><div class="dow">Thu</div><div class="dnum">4</div></div>
+          <div class="date-cell"><div class="dow">Fri</div><div class="dnum">5</div></div>
+          <div class="date-cell end"><div class="dow">Sat</div><div class="dnum">6</div></div>
+        </div>
+      </div>
+
+      <div class="hero-collage">
+        <div data-label="Atal Tunnel"
+             style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/b/b9/Atal_Tunnel.jpg')"></div>
+        <div data-label="Sissu, Lahaul"
+             style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/e/e0/Ghepan_Goh_Peak_visible_from_Plm_dhara_waterfall%2C_Sissu_%28Lahaul%29.jpg')"></div>
+        <div data-label="Bhaga river, Jispa"
+             style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/4/46/Bhaga_Jispa_Upstream_Lahaul_Himachal_Oct20_D72_18317.jpg')"></div>
+        <div data-label="Keylong valley"
+             style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/2/27/Keylong_West_Lahaul_Himachal_Oct22_A7C_03375_panorama.jpg')"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================
+     OVERVIEW · stats + route + ratings
+     ============================================================ -->
+<section id="overview">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">At a glance</span>
+      <h2>One week. One valley. Slow on purpose.</h2>
+      <p class="lead">Five days in the Lahaul valley, two on the Volvo. Total ride distance under 300 km — about a third of what the Hanle or Zanskar options would have asked of you. The trip is built around the <b>Atal Tunnel</b>: it bypasses Rohtang Pass entirely, opens the Lahaul side in any weather, and means you can be at Sissu within 90 minutes of leaving Manali.</p>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat"><div class="k">Total cost / pp</div><div class="v">₹33k</div></div>
+      <div class="stat"><div class="k">Ride distance</div><div class="v">~280<small>km</small></div></div>
+      <div class="stat"><div class="k">Highest sleep</div><div class="v">10,500<small>ft</small></div></div>
+      <div class="stat"><div class="k">Buffer days</div><div class="v">1.5</div></div>
+    </div>
+
+    <div class="plan-route">
+      <span class="pill">BLR</span><span class="arrow">→</span>
+      <span class="pill">Delhi</span><span class="arrow">→</span>
+      <span class="pill">🚌 Manali 6,725 ft</span><span class="arrow">→</span>
+      <span class="pill">Naggar + Sethan</span><span class="arrow">→</span>
+      <span class="pill">🏍️ Atal Tunnel</span><span class="arrow">→</span>
+      <span class="pill">Sissu 10,235 ft</span><span class="arrow">→</span>
+      <span class="pill">Keylong 10,100 ft</span><span class="arrow">→</span>
+      <span class="pill">Jispa 10,500 ft</span><span class="arrow">→</span>
+      <span class="pill">🚌 Delhi</span><span class="arrow">→</span>
+      <span class="pill">BLR</span>
+    </div>
+
+    <div class="ratings">
+      <div class="rating" data-tone="good"><div class="k">Effort</div><div class="v">2<small>/5</small></div><div class="rmeter"><span class="on"></span><span class="on"></span><span></span><span></span><span></span></div></div>
+      <div class="rating" data-tone="good"><div class="k">Cost</div><div class="v">1<small>/5</small></div><div class="rmeter"><span class="on"></span><span></span><span></span><span></span><span></span></div></div>
+      <div class="rating" data-tone="hot"><div class="k">Awe</div><div class="v">4<small>/5</small></div><div class="rmeter"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div></div>
+      <div class="rating" data-tone="good"><div class="k">Risk</div><div class="v">2<small>/5</small></div><div class="rmeter"><span class="on"></span><span class="on"></span><span></span><span></span><span></span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PHOTO STRIP
+     ============================================================ -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="photo-strip">
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/e/eb/Old_Manali_2.jpg')"></div><figcaption>Old Manali — your first night, your last night.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/3/3a/Hidimba_Devi_Temple%2C_Dhungri_Manali_2.jpg')"></div><figcaption>Hadimba Temple, Dhungri — 16<sup>th</sup>-c. cedar pagoda.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/d/de/Mall_Road%2C_Manali.jpg')"></div><figcaption>Mall Road, Manali — the boring side; the good food is in Old Manali.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/1/11/Kullu_Valley%2C_Naggar_Castle%2C_India.jpg')"></div><figcaption>Naggar Castle — heritage hotel + Roerich Gallery nearby.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/b/b5/Solang_Valley%2C_Manali.jpg')"></div><figcaption>Solang valley — scenic loop on Day 1.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/b/b9/Atal_Tunnel.jpg')"></div><figcaption>Atal Tunnel — 9.02 km, opened 2020, bypasses Rohtang.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/e/e0/Ghepan_Goh_Peak_visible_from_Plm_dhara_waterfall%2C_Sissu_%28Lahaul%29.jpg')"></div><figcaption>Plm Dhara waterfall, Sissu, with Ghepan Goh peak behind.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/f/f1/Ghepan_Monastery_Stupa_Sissu_Lahaul_Oct20_D72_18646.jpg')"></div><figcaption>Sissu monastery stupa — the village is quietly Buddhist.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/3/32/Gondhla_Fort%2C_Lahaul%2C_Himachal_Pradesh_3.jpg')"></div><figcaption>Gondhla Fort — 8-story Lahauli tower fort.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/2/27/Keylong_West_Lahaul_Himachal_Oct22_A7C_03375_panorama.jpg')"></div><figcaption>Keylong panorama — admin HQ of Lahaul-Spiti.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/9/98/Shashur_Monastery_04.jpg')"></div><figcaption>Shashur Monastery, 17<sup>th</sup>-c., above Keylong.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/1/1a/Jispa_Village_View_Gemur_Lahaul_Oct22_A7C_03384.jpg')"></div><figcaption>Jispa village, Gemur ridge behind — your last sleep before turnaround.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/4/46/Bhaga_Jispa_Upstream_Lahaul_Himachal_Oct20_D72_18317.jpg')"></div><figcaption>Bhaga river upstream of Jispa.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/9/9c/Bhaga_River_Darcha_Gemur_Lahaul_Jun24_A7CR_00231.jpg')"></div><figcaption>Bhaga at Darcha — June meltwater colors.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/3/3d/Trilokinath_Temple_01.jpg')"></div><figcaption>Trilokinath Temple — the optional half-day detour.</figcaption></figure>
+      <figure><div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/8/88/Chandra_Taal_%28Lake%29%2C_HP%2C_India%2C_D35_7333_nx01.jpg')"></div><figcaption>Chandra Taal — the moon lake. Alternative shape only.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ITINERARY
+     ============================================================ -->
+<section id="itinerary" style="background: var(--surface-soft); padding-top: var(--s-section);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Day by day</span>
+      <h2>The week, slowly.</h2>
+      <p class="lead">Short rides on most days. The longest single saddle session is the Fri Jun 5 return (Jispa → Manali, ~90 km, 4 hrs) — and even that has plenty of stops. Everything else is under 50 km.</p>
+    </div>
+
+    <div class="plan-body">
+      <div>
+        <div class="itin">
+          <h3>Day-by-day</h3>
+          <ul class="itin-list">
+            <li><div class="day">Sat<b>May 30</b></div><div class="what"><b>BLR → DEL → Volvo to Manali.</b> Morning flight BLR → DEL. Lunch + airport reset. Reach Kashmiri Gate ISBT by 18:30. Board HRTC AC sleeper Volvo (departs ~19:00) toward Manali. <b>~520 km, ~14 hrs.</b> Sleep on the bus.</div><div class="alt">bus</div></li>
+            <li><div class="day">Sun<b>May 31</b></div><div class="what"><b>Arrive Manali ~09:00.</b> Check into Old Manali homestay. Quick breakfast (Café 1947 or Lazy Dog). Pick up the bike. Afternoon detour: <b>ride to Naggar (~21 km)</b> — Roerich Art Gallery + Naggar Castle (the heritage HPTDC hotel, also a quiet lunch stop). Return via the Solang Valley scenic loop (~50 km round). Evening: Hadimba Temple + Old Manali cafés.</div><div class="alt">6,725 ft</div></li>
+            <li><div class="day">Mon<b>Jun 1</b></div><div class="what"><b>Sethan day.</b> Morning ride <b>Manali → Sethan (~12 km)</b> — Tibetan-Buddhist village perched above Hampta nala. Coffee with a Hampta peak view. Walk the village trails. Return Manali by lunch. Afternoon: pack for Lahaul, lazy café evening, early sleep.</div><div class="alt">6,725 ft</div></li>
+            <li><div class="day">Tue<b>Jun 2</b></div><div class="what"><b>Ride Manali → Sissu via Atal Tunnel.</b> <b>~40 km, ~1.5 hrs.</b> The tunnel is 9.02 km of straight, lit, all-weather road — it has made this trip possible at any time of year. Lunch at Sissu Dhaba. Easy 1-km walk to <b>Plm Dhara waterfall</b> + Sissu Lake. Detour to <b>Gondhla Fort</b> (8-story Lahauli tower fort, ~12 km from Sissu). Sleep Sissu.</div><div class="alt">10,235 ft</div></li>
+            <li><div class="day">Wed<b>Jun 3</b></div><div class="what"><b>Ride Sissu → Keylong.</b> <b>~25 km, ~1 hr.</b> Quick morning ride. Late breakfast in Keylong bazaar. Visit <b>Shashur Monastery</b> (17<sup>th</sup>-c. Drukpa Kagyu, ~3 km uphill). Cross the Bhaga river to <b>Kardang Monastery</b> (12<sup>th</sup>-c., older + quieter than Shashur). <span style="color:var(--lahaul); font-weight:600;">Optional half-day detour:</span> ride west to <b>Trilokinath Temple</b> (~40 km via Udaipur HP — adds 3 hrs but the temple is genuinely ancient + hidden).</div><div class="alt">10,100 ft</div></li>
+            <li><div class="day">Thu<b>Jun 4</b></div><div class="what"><b>Ride Keylong → Jispa.</b> <b>~21 km, ~45 min</b> — the shortest day. Lunch at Jispa Journeys riverside café. Visit <b>Gemur village</b> (4 km past Jispa, 16<sup>th</sup>-c. monastery, traditional Lahauli houses). Late afternoon ride back to <b>Tandi sangam</b> (Chandra + Bhaga confluence, ~25 km — sacred, photographable, almost no tourists). Sleep in a riverside camp at Jispa.</div><div class="alt h">10,500 ft</div></li>
+            <li><div class="day">Fri<b>Jun 5</b></div><div class="what"><b>Slow morning · ride Jispa → Manali.</b> <b>~90 km, ~4 hrs</b> via Keylong → Sissu → Atal Tunnel. Last river stop at Tandi. Return bike at Manali ~14:00. Lunch + Manali bazaar. Board Volvo Manali → Delhi at ~18:00 (<b>~520 km, ~14 hrs</b>). Sleep on the bus.</div><div class="alt">bus</div></li>
+            <li><div class="day">Sat<b>Jun 6</b></div><div class="what"><b>Arrive Delhi 08:00.</b> Airport lounge or hotel for shower + reset. Afternoon flight DEL → BLR. <b>Home by evening.</b></div><div class="alt">—</div></li>
+          </ul>
+
+          <!-- altitude profile -->
+          <div class="alt-profile" aria-label="Altitude profile">
+            <div style="font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:8px;">Altitude profile (sleeping)</div>
+            <div class="alt-row"><div class="label">May 31 · Manali</div><div class="bar"><span style="width:38%"></span></div><div class="v">6,725</div></div>
+            <div class="alt-row"><div class="label">Jun 1 · Manali</div><div class="bar"><span style="width:38%"></span></div><div class="v">6,725</div></div>
+            <div class="alt-row"><div class="label">Jun 2 · Sissu</div><div class="bar"><span style="width:58%"></span></div><div class="v">10,235</div></div>
+            <div class="alt-row"><div class="label">Jun 3 · Keylong</div><div class="bar"><span style="width:57%"></span></div><div class="v">10,100</div></div>
+            <div class="alt-row"><div class="label">Jun 4 · Jispa</div><div class="bar"><span style="width:60%"></span></div><div class="v">10,500</div></div>
+          </div>
+
+          <div class="callout lahaul" style="margin-top: var(--s-base);">
+            <b>Alternative shape · the Chandratal big-day.</b> If you want one really ambitious day inside the relaxed week, swap Day Jun 4 (Keylong → Jispa easy) for: <b>Manali → Chandra Taal</b> via Gramphu → Batal → Kunzum Pass (~120 km one-way, 6–7 hrs on rough track), camp at Batal or the lake, ride back next morning. The road typically opens late May to mid-June — pre-check via HRTC or local. <b>Adds:</b> the moon lake at 14,100 ft. <b>Costs:</b> a hard day on a Bullet, less time at Jispa, and altitude exposure you don't otherwise have. Only do it if both of you actually want it.
+          </div>
+
+          <div class="callout ok" style="margin-top: var(--s-base);">
+            <b>Why the Atal Tunnel route, not Rohtang.</b> Rohtang Pass (13,058 ft) requires a separate permit, often closes for snow/landslide into June, and is usually clogged with day-trippers. The <b>Atal Tunnel</b> (Oct 2020) is 9 km, lit, drained, open year-round. Permits = none. Time saved = ~3 hrs each way. The old Rohtang road is now lovely + empty if you ever want to go back for nostalgia — but use the tunnel for actual transit.
+          </div>
+        </div>
+      </div>
+
+      <div class="info-stack">
+        <div class="info-card">
+          <h4>Cost · per person, lean tier</h4>
+          <div class="kv"><span class="k">BLR ↔ DEL flights</span><span class="v">₹11,000</span></div>
+          <div class="kv"><span class="k">Delhi ↔ Manali Volvo (2 × ₹2,500)</span><span class="v">₹5,000</span></div>
+          <div class="kv"><span class="k">Bike rental · 5 days × ₹500 (Bullet 350)</span><span class="v">₹2,500</span></div>
+          <div class="kv"><span class="k">Fuel (~360 km incl. detours)</span><span class="v">₹1,400</span></div>
+          <div class="kv"><span class="k">Stay · 5N × ₹1,100 (Manali + Sissu + Keylong + Jispa)</span><span class="v">₹5,500</span></div>
+          <div class="kv"><span class="k">Food · 7 days × ₹750</span><span class="v">₹5,250</span></div>
+          <div class="kv"><span class="k">Misc · gear deposit, entries, Delhi transit</span><span class="v">₹2,500</span></div>
+          <div class="total"><span class="k">Total / person</span><span class="v">₹33,150</span></div>
+          <div style="margin-top: var(--s-md); padding-top: var(--s-md); border-top: 1px dashed var(--hairline); font-size: 12px; color: var(--muted);">
+            <b style="color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:0.06em;">Variants</b><br />
+            <b>Add Trilokinath detour:</b> +₹500 fuel + ₹500 food = <b>₹34,150/pp</b>.<br />
+            <b>RE Himalayan 450 instead of Bullet 350:</b> +₹3,000 — more comfortable on the Atal Tunnel ride.<br />
+            <b>Naggar Castle (heritage stay) for 1 night:</b> +₹1,400 — worth it once.
+          </div>
+        </div>
+
+        <div class="weather-tile">
+          <div style="font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.06em;">Weather · Late May / Early June</div>
+          <div class="big" style="margin-top:8px;">18 – 25°<span>C day</span></div>
+          <div class="sub">Manali warm, Lahaul side ~7°C cooler. Lahaul is in rain shadow — much drier than Kullu. Pre-monsoon rare before Jun 8.</div>
+          <div class="row">
+            <div>Manali 🌤️ 13–15°C night</div>
+            <div>Sissu/Jispa ❄️ 6–9°C night</div>
+            <div>🌧️ Rain chance: <b>~15–25%</b></div>
+            <div>Atal Tunnel ✅ open year-round</div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h4>What this trip demands</h4>
+          <p style="margin:0; font-size:14px;"><b>Fitness:</b> light. Longest ride is the Fri return at ~90 km. No high passes (Atal Tunnel does the work). No hikes longer than 2 km.</p>
+          <p style="margin:var(--s-sm) 0 0; font-size:14px;"><b>Altitude:</b> Sissu, Keylong, Jispa all sit ~10,000–10,500 ft. Mild AMS possible the first night. Diamox is optional, not mandatory — most people are fine after 24 hrs.</p>
+          <p style="margin:var(--s-sm) 0 0; font-size:14px;"><b>Prep:</b> Volvo seats booked ≥ 1 week ahead (HRTC website / Redbus). Bike rental booked ≥ 2 weeks ahead. No permits required for Indians.</p>
+        </div>
+
+        <div class="remember">
+          <h4>Don't forget · for the ride</h4>
+          <div class="chips">
+            <span class="chip"><span class="em">🪪</span>Driving licence + 2 copies</span>
+            <span class="chip"><span class="em">⛑️</span>ISI helmet (or quality rental one)</span>
+            <span class="chip"><span class="em">🧤</span>Riding gloves</span>
+            <span class="chip"><span class="em">🧥</span>Riding jacket / windproof shell</span>
+            <span class="chip"><span class="em">🦺</span>Knee guards (optional)</span>
+            <span class="chip"><span class="em">🌧️</span>Rain shell (pre-monsoon possible)</span>
+            <span class="chip"><span class="em">🦗</span>Ear plugs</span>
+            <span class="chip"><span class="em">🔦</span>Headlamp (Keylong power cuts)</span>
+          </div>
+          <h4 style="margin-top: var(--s-lg);">Don't forget · everything else</h4>
+          <div class="chips">
+            <span class="chip"><span class="em">💊</span>Diamox (mild dose, optional)</span>
+            <span class="chip"><span class="em">💊</span>Avomine for the Volvo nights</span>
+            <span class="chip"><span class="em">🧥</span>Down jacket (Jispa night)</span>
+            <span class="chip"><span class="em">🥾</span>Trek shoes (Gondhla Fort + waterfall walks)</span>
+            <span class="chip"><span class="em">💰</span>₹12k cash (Keylong ATMs unreliable)</span>
+            <span class="chip"><span class="em">📵</span>BSNL prepaid SIM (only network in interior Lahaul)</span>
+            <span class="chip"><span class="em">🔋</span>Power bank</span>
+            <span class="chip"><span class="em">🧴</span>SPF 50 (UV is high at altitude)</span>
+            <span class="chip"><span class="em">🎫</span>Volvo + flight tickets printed</span>
+            <span class="chip"><span class="em">🩹</span>Basic first-aid kit</span>
+            <span class="chip"><span class="em">📷</span>Camera (Tandi sangam at dusk)</span>
+            <span class="chip"><span class="em">📚</span>A book (this is that kind of trip)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     HIDDEN GEMS
+     ============================================================ -->
+<section id="hidden">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Not on most itineraries</span>
+      <h2>The places everyone else misses.</h2>
+      <p class="lead">The Manali → Jispa road has been on every Instagram reel since the Atal Tunnel opened. These are the side-stops that are still quiet — old monasteries, riverside confluences, tower forts, and the village above Hampta that almost no day-tripper visits.</p>
+    </div>
+
+    <div class="gem-grid">
+      <div class="gem">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/3/32/Gondhla_Fort%2C_Lahaul%2C_Himachal_Pradesh_3.jpg')"></div>
+        <div class="body">
+          <span class="tag">Lahaul · 5 km from Sissu</span>
+          <h4>Gondhla Fort</h4>
+          <p>An 8-story timber-and-stone tower fort built by the Thakur of Gondhla in the 17<sup>th</sup> century. Painted murals on the upper floors. Mostly empty on weekdays — you may need to find the caretaker for the key.</p>
+        </div>
+      </div>
+
+      <div class="gem">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/9/98/Shashur_Monastery_04.jpg')"></div>
+        <div class="body">
+          <span class="tag">Lahaul · 3 km above Keylong</span>
+          <h4>Shashur Monastery</h4>
+          <p>17<sup>th</sup>-century Drukpa Kagyu monastery, 16 m thangkas, dramatic views down the Bhaga valley. Quieter than the bigger Spiti gompas. The walk up from Keylong town is the warm-up your trip needs.</p>
+        </div>
+      </div>
+
+      <div class="gem">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/2/27/Keylong_West_Lahaul_Himachal_Oct22_A7C_03375_panorama.jpg')"></div>
+        <div class="body">
+          <span class="tag">Lahaul · across Bhaga from Keylong</span>
+          <h4>Kardang Monastery</h4>
+          <p>12<sup>th</sup>-century, older than Shashur, and on the opposite bank of the Bhaga — which means you have to cross the river bridge to get there. Most day-trippers skip it. The view back over Keylong at sunset is the reward.</p>
+        </div>
+      </div>
+
+      <div class="gem">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/9/9c/Bhaga_River_Darcha_Gemur_Lahaul_Jun24_A7CR_00231.jpg')"></div>
+        <div class="body">
+          <span class="tag">Lahaul · between Tandi + Keylong</span>
+          <h4>Tandi sangam (Chandra-Bhaga)</h4>
+          <p>The sacred confluence where the Chandra and Bhaga rivers meet to become the Chenab. Cremation ghats, a small temple, and a viewpoint that is consistently empty in the late afternoon. Photograph it at golden hour.</p>
+        </div>
+      </div>
+
+      <div class="gem">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/1/1a/Jispa_Village_View_Gemur_Lahaul_Oct22_A7C_03384.jpg')"></div>
+        <div class="body">
+          <span class="tag">Lahaul · 4 km past Jispa</span>
+          <h4>Gemur village + monastery</h4>
+          <p>A 16<sup>th</sup>-century monastery and traditional Lahauli houses with slate roofs and carved windows. Walk the upper lane, then sit by the apricot trees. This is what every "village stay" Instagrammer is trying to sell — except here you actually find it.</p>
+        </div>
+      </div>
+
+      <div class="gem">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/3/3d/Trilokinath_Temple_01.jpg')"></div>
+        <div class="body">
+          <span class="tag">Pattan valley · 40 km west of Keylong</span>
+          <h4>Trilokinath Temple</h4>
+          <p>Sacred to both Hindus and Buddhists — an 8<sup>th</sup>-century shrine to Avalokiteshvara, accessed via a quiet ghat road through the Pattan valley. Adds half a day to the Keylong stop but you'll have the place to yourselves. The "hidden gem" you brag about later.</p>
+        </div>
+      </div>
+
+      <div class="gem">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/1/11/Kullu_Valley%2C_Naggar_Castle%2C_India.jpg')"></div>
+        <div class="body">
+          <span class="tag">Kullu · 21 km from Manali</span>
+          <h4>Naggar Castle + Roerich Gallery</h4>
+          <p>The castle is now a HPTDC heritage hotel (you can lunch there even if you don't stay). 200 metres uphill: the Nicholas Roerich Estate — paintings, mountain studio, and a feeling that nothing has changed since the 1930s. Half-day from Manali on Day 1.</p>
+        </div>
+      </div>
+
+      <div class="gem">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/b/b5/Solang_Valley%2C_Manali.jpg')"></div>
+        <div class="body">
+          <span class="tag">Kullu · 12 km from Manali</span>
+          <h4>Sethan village</h4>
+          <p>A small Tibetan-Buddhist village above the Hampta nala. Famous in winter for igloo stays — almost unknown in summer. Half a day's ride from Manali, with views straight at the Indrasan and Deo Tibba massifs. Coffee at one of the village cafés is the entire trip in one moment.</p>
+        </div>
+      </div>
+
+      <div class="gem">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/8/88/Chandra_Taal_%28Lake%29%2C_HP%2C_India%2C_D35_7333_nx01.jpg')"></div>
+        <div class="body">
+          <span class="tag">Spiti · 120 km from Manali (alt only)</span>
+          <h4>Chandra Taal · the moon lake</h4>
+          <p>Crescent-shaped glacial lake at 14,100 ft, only reached on the relaxed itinerary by sacrificing a Jispa night. The road via Gramphu → Batal → Kunzum Pass typically opens late May. Hard day, sublime arrival. <b>Only do this if both of you really want it.</b></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STAYS
+     ============================================================ -->
+<section id="stays" style="background: var(--surface-soft);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Where to sleep</span>
+      <h2>Stays · curated, three tiers per stop.</h2>
+      <p class="lead">For each stop, one budget pick, one mid-range, one splurge. Prices are May/June rates per night for a double room. Book Manali + Naggar two weeks ahead (popular); Lahaul stays usually open up closer in.</p>
+    </div>
+
+    <div class="stay-grid">
+
+      <div class="stay">
+        <h4><span class="dot"></span>Manali</h4>
+        <div class="loc">2 nights · Old Manali side preferred</div>
+        <div class="picks">
+          <div class="pick"><span class="tier">Budget</span><span class="name">Drifters Inn / Apple Tree</span><span class="price">₹800–1,200</span></div>
+          <div class="pick"><span class="tier">Mid</span><span class="name">Sunshine Himalayan Cottage</span><span class="price">₹2,500–3,500</span></div>
+          <div class="pick"><span class="tier">Splurge</span><span class="name">The Himalayan / Snow Valley Resorts</span><span class="price">₹6,000+</span></div>
+        </div>
+        <p style="font-size:13px; color:var(--muted); margin: var(--s-md) 0 0;">Old Manali for cafés + walkable old village. Mall Road area for proximity to bike rentals. Riverside zones (Naggar Road) for quiet.</p>
+      </div>
+
+      <div class="stay">
+        <h4><span class="dot"></span>Naggar (alt for Day 1)</h4>
+        <div class="loc">21 km from Manali · 1-night detour worth considering</div>
+        <div class="picks">
+          <div class="pick"><span class="tier">Budget</span><span class="name">Poonam Mountain Lodge</span><span class="price">₹1,200–1,800</span></div>
+          <div class="pick"><span class="tier">Mid</span><span class="name">Ragini Resort / Hotel Snow View</span><span class="price">₹2,500–3,500</span></div>
+          <div class="pick"><span class="tier">Splurge</span><span class="name">The Castle (HPTDC heritage)</span><span class="price">₹3,500–5,500</span></div>
+        </div>
+        <p style="font-size:13px; color:var(--muted); margin: var(--s-md) 0 0;">Staying at Naggar Castle even one night is its own thing — built 1460, walls thick enough you feel the weight of the place.</p>
+      </div>
+
+      <div class="stay">
+        <h4><span class="dot"></span>Sissu</h4>
+        <div class="loc">1 night · Lahaul side, first stop after Atal Tunnel</div>
+        <div class="picks">
+          <div class="pick"><span class="tier">Budget</span><span class="name">Greater Himalaya Homestay</span><span class="price">₹900–1,500</span></div>
+          <div class="pick"><span class="tier">Mid</span><span class="name">Mountain Avatar / Hotel Triveni</span><span class="price">₹2,200–3,200</span></div>
+          <div class="pick"><span class="tier">Splurge</span><span class="name">Sissu Resort (riverside cottages)</span><span class="price">₹4,500–6,500</span></div>
+        </div>
+        <p style="font-size:13px; color:var(--muted); margin: var(--s-md) 0 0;">Limited inventory — Sissu has exploded since the tunnel. Book ahead. Riverside rooms are the move.</p>
+      </div>
+
+      <div class="stay">
+        <h4><span class="dot"></span>Keylong</h4>
+        <div class="loc">1 night · admin HQ of Lahaul-Spiti</div>
+        <div class="picks">
+          <div class="pick"><span class="tier">Budget</span><span class="name">Hotel Tashi Deleg</span><span class="price">₹900–1,500</span></div>
+          <div class="pick"><span class="tier">Mid</span><span class="name">Hotel Snow Land</span><span class="price">₹1,800–2,800</span></div>
+          <div class="pick"><span class="tier">Govt</span><span class="name">HPTDC Hotel Chandrabhaga</span><span class="price">₹2,200–3,200</span></div>
+        </div>
+        <p style="font-size:13px; color:var(--muted); margin: var(--s-md) 0 0;">Keylong is more functional than picturesque — you sleep here because it's the natural midpoint, not for the view. The view comes when you walk up to Shashur.</p>
+      </div>
+
+      <div class="stay">
+        <h4><span class="dot"></span>Jispa</h4>
+        <div class="loc">1 night · the photogenic one</div>
+        <div class="picks">
+          <div class="pick"><span class="tier">Budget</span><span class="name">Padma Lodge / homestays</span><span class="price">₹1,000–1,500</span></div>
+          <div class="pick"><span class="tier">Camp</span><span class="name">Jispa Journeys riverside camp</span><span class="price">₹2,500–4,000</span></div>
+          <div class="pick"><span class="tier">Mid</span><span class="name">Hotel Ibex</span><span class="price">₹3,000–4,500</span></div>
+        </div>
+        <p style="font-size:13px; color:var(--muted); margin: var(--s-md) 0 0;">The river-side camp at Jispa Journeys is the iconic night of the trip — you fall asleep to the Bhaga and wake up to the mountains across it.</p>
+      </div>
+
+      <div class="stay">
+        <h4><span class="dot"></span>Delhi transit</h4>
+        <div class="loc">Sat May 30 lunch · Sat Jun 6 morning shower</div>
+        <div class="picks">
+          <div class="pick"><span class="tier">Cheap</span><span class="name">Bloomrooms @ Janpath</span><span class="price">₹2,000–2,800/day-use</span></div>
+          <div class="pick"><span class="tier">Lounge</span><span class="name">Plaza Premium Lounge T3</span><span class="price">₹2,500/4-hr access</span></div>
+          <div class="pick"><span class="tier">Splurge</span><span class="name">Holiday Inn Aerocity</span><span class="price">₹4,500–7,000/day-use</span></div>
+        </div>
+        <p style="font-size:13px; color:var(--muted); margin: var(--s-md) 0 0;">Sat Jun 6 morning after a Volvo night, you'll want a shower, breakfast, and a quiet 4 hrs before the flight. Lounge access is the highest-leverage spend of the trip.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOD
+     ============================================================ -->
+<section id="food">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What to eat</span>
+      <h2>The food.</h2>
+      <p class="lead">Two cuisines blend across this trip: <b>Pahari Himachali</b> on the Kullu side (Manali, Naggar), and <b>Lahauli + Tibetan</b> the moment you cross the Atal Tunnel. Order one of each as you ride north.</p>
+    </div>
+
+    <div class="food-grid">
+      <div class="food">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/f/f9/Siddu_%E2%80%93_Traditional_Steamed_Bread_from_Himachal_Pradesh.jpg')"></div>
+        <div class="body">
+          <h4>Siddu</h4>
+          <div class="tag">Himachali · Kullu side</div>
+          <p>Steamed wheat-flour bun stuffed with walnut, poppyseed or dal paste. Served with desi ghee and chutney. The breakfast you'll order three times.</p>
+        </div>
+      </div>
+
+      <div class="food">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/c/c1/Himachal_Pradesh_cusine_-_Dham.jpg')"></div>
+        <div class="body">
+          <h4>Dham</h4>
+          <div class="tag">Himachali · festival thali</div>
+          <p>The Pahari feast — rice, madra (chickpea yogurt curry), kaale chane, mash dal, mittha (sweet rice). Served on a leaf at weddings + temple meals. Look for it in Manali on a Sunday.</p>
+        </div>
+      </div>
+
+      <div class="food">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/5/5d/Indian_style_pan_fried_Trout_Fish_masala_from_Himalayas.jpg')"></div>
+        <div class="body">
+          <h4>Pan-fried trout</h4>
+          <div class="tag">Kullu / Tirthan side</div>
+          <p>Rainbow trout farmed in the Beas + Tirthan rivers. Pan-fried with garlic-chilli rub. Drifters Inn in Manali and the Tirthan-side cafés do it best. The protein-y dinner after a long ride.</p>
+        </div>
+      </div>
+
+      <div class="food">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/b/bc/Tingmo_%E2%80%93_Traditional_Tibetan_Dish_Prepared_During_Fagli_Festival_in_Lahaul_and_Spiti.jpg')"></div>
+        <div class="body">
+          <h4>Tingmo</h4>
+          <div class="tag">Tibetan · Lahaul side</div>
+          <p>Steamed Tibetan bread, fluffy and slightly sweet, served alongside curries + stews. Every Sissu and Keylong dhaba serves it — it's the Lahauli equivalent of naan.</p>
+        </div>
+      </div>
+
+      <div class="food">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/f/fe/Thukpa_1.jpg')"></div>
+        <div class="body">
+          <h4>Thukpa</h4>
+          <div class="tag">Tibetan · soul food</div>
+          <p>Hand-pulled noodle soup with vegetables (or chicken/mutton), tomato + scallion broth. Order it on the cold first night at Sissu — the bowl warms you from the inside.</p>
+        </div>
+      </div>
+
+      <div class="food">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/1/11/Steamed_momos_-_Tibetan_cuisine.jpg')"></div>
+        <div class="body">
+          <h4>Momos</h4>
+          <div class="tag">Tibetan · everywhere</div>
+          <p>Steamed or pan-fried. Veg, chicken, mutton. Lahaul versions have a slightly thicker wrapper than Delhi street momos. Best dipped in red chilli chutney made with sichuan-style peppers.</p>
+        </div>
+      </div>
+
+      <div class="food">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/3/39/Khambir_bread.jpg')"></div>
+        <div class="body">
+          <h4>Khambir</h4>
+          <div class="tag">Trans-Himalayan flatbread</div>
+          <p>Yeasted Ladakhi-style flatbread, hard crust, soft interior. Eaten with butter tea (po cha) at dawn — Lahauli homestays often serve it for breakfast. Travels well; pack a piece for the road.</p>
+        </div>
+      </div>
+
+      <div class="food">
+        <div class="ph" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/9/9a/Bal_mithai.jpg')"></div>
+        <div class="body">
+          <h4>Bal mithai (bonus)</h4>
+          <div class="tag">Kumaoni · Delhi pre-flight stop</div>
+          <p>Caramelized milk fudge rolled in white sugar pearls. Not strictly Himachali — but if you stop near Almora/Nainital or hit Khan Market in Delhi on the way back, this is the souvenir.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top: var(--s-xl);">
+      <b>Where to eat · concrete picks.</b><br />
+      <b>Manali:</b> Café 1947 (riverside, breakfast), Drifters Inn (trout, dinner), Lazy Dog (Old Manali, coffee + bowls), People's Café (cheap thalis), Johnson's Café (continental + bakery).<br />
+      <b>Naggar:</b> The Castle restaurant (Sunday lunch is a thing), La Plage (riverside, more upscale).<br />
+      <b>Sissu:</b> Sissu Dhaba (the original), Hotel Triveni (trout), Mountain Avatar café.<br />
+      <b>Keylong:</b> Hotel Tashi Deleg dining room (Tibetan), Lahauli Snowland (Pahari).<br />
+      <b>Jispa:</b> Jispa Journeys riverside kitchen (best dinner of the trip), Padma Lodge homestay meals.
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WEATHER · date-specific
+     ============================================================ -->
+<section id="weather" style="background: var(--surface-soft);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Weather across the actual dates</span>
+      <h2>May 30 → Jun 6 · day by day.</h2>
+      <p class="lead">Pulled from late-May / early-June climate averages for Manali, Sissu, Keylong, and Jispa. Lahaul side is in the Pir Panjal rain shadow — dramatically drier than Kullu. Mild days, cool nights. Pre-monsoon doesn't usually hit Lahaul until late June. Left border: 🟢 dry · 🔵 moderate · 🟠 rain risk.</p>
+    </div>
+
+    <div class="wx-grid">
+      <div class="wx-cell" data-rain="dry"><div class="dow">Sat</div><div class="date">30</div><div class="emoji">🌤️</div><div class="temps">41° / <span class="lo">27°</span></div><div class="rain">🌧️ 5%</div><div class="loc">Delhi → bus</div></div>
+      <div class="wx-cell" data-rain="mid"><div class="dow">Sun</div><div class="date">31</div><div class="emoji">⛅</div><div class="temps">24° / <span class="lo">13°</span></div><div class="rain">🌧️ 20%</div><div class="loc">Manali + Naggar</div></div>
+      <div class="wx-cell" data-rain="mid"><div class="dow">Mon</div><div class="date">1</div><div class="emoji">⛅</div><div class="temps">25° / <span class="lo">14°</span></div><div class="rain">🌧️ 22%</div><div class="loc">Sethan day</div></div>
+      <div class="wx-cell" data-rain="dry"><div class="dow">Tue</div><div class="date">2</div><div class="emoji">☀️</div><div class="temps">18° / <span class="lo">8°</span></div><div class="rain">🌧️ 12%</div><div class="loc">Sissu</div></div>
+      <div class="wx-cell" data-rain="dry"><div class="dow">Wed</div><div class="date">3</div><div class="emoji">☀️</div><div class="temps">19° / <span class="lo">7°</span></div><div class="rain">🌧️ 10%</div><div class="loc">Keylong</div></div>
+      <div class="wx-cell" data-rain="dry"><div class="dow">Thu</div><div class="date">4</div><div class="emoji">☀️</div><div class="temps">19° / <span class="lo">6°</span></div><div class="rain">🌧️ 10%</div><div class="loc">Jispa</div></div>
+      <div class="wx-cell" data-rain="mid"><div class="dow">Fri</div><div class="date">5</div><div class="emoji">⛅</div><div class="temps">25° / <span class="lo">14°</span></div><div class="rain">🌧️ 25%</div><div class="loc">Manali → bus</div></div>
+      <div class="wx-cell" data-rain="dry"><div class="dow">Sat</div><div class="date">6</div><div class="emoji">🌤️</div><div class="temps">42° / <span class="lo">28°</span></div><div class="rain">🌧️ 5%</div><div class="loc">Delhi → home</div></div>
+    </div>
+
+    <p style="color: var(--muted); font-size: 12px; margin-top: var(--s-md);">Temperatures are daytime highs / nighttime lows in °C. The 7°C drop you'll feel the moment you cross the Atal Tunnel from Manali (humid Kullu warmth) into Sissu (dry Lahauli cool) is the most distinct climate transition of the trip — and the reason you need a light fleece + windproof shell in your tank-bag for Day 2.</p>
+
+    <div class="callout ok" style="margin-top: var(--s-lg);">
+      <b>Why this window is the sweet spot.</b> <br />
+      &bull; <b>Atal Tunnel:</b> open year-round, no surprises. <br />
+      &bull; <b>Lahaul valleys:</b> defrosted by mid-May; full grass + apricot blossom in early June. <br />
+      &bull; <b>Pre-monsoon:</b> usually arrives in Manali/Kullu by mid-June and reaches Lahaul only by late June — your dates are pre-monsoon-clear. <br />
+      &bull; <b>Tourist density:</b> the big Delhi rush starts after Jun 7 (Bakri-Eid / school vacation peak) — you ride out just before the wave. <br />
+      &bull; <b>Roads beyond Jispa:</b> Baralacha La (~July) + Shinku La (highly variable) still snow-blocked, but you don't need them — you stop at Jispa.
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="wrap">
+    <p>Compiled for a 7-night window: May 30 → Jun 6, 2026 · Bangalore → 🏔️ → Bangalore</p>
+    <p style="margin-top: var(--s-sm); font-size: 12px;">All photos: <a href="https://commons.wikimedia.org" style="color:var(--muted);">Wikimedia Commons</a>, CC-licensed. Costs are lean-tier estimates for 2 sharing, in INR per person. Verify Volvo + bike + stay bookings before locking dates.</p>
+    <p class="easter">"At some point, you have to choose. Trips don't pick themselves." — pinned, May 2026 ✦</p>
+    <p class="credit">researched, written, costed, photographed, second-guessed and curated entirely by <b>Mohan</b>.<br /><b>Rajesh</b> did not contribute, did not plan, did not weigh in, did not check a single flight fare — and so, by his own choice, cannot take any credit for this plan. he remains a fake traveler by his own actions.</p>
+  </div>
+</footer>
+
+<script>
+  // Active section highlight
+  const links = document.querySelectorAll('.nav-tabs a');
+  const sections = ['overview','itinerary','hidden','stays','food','weather'].map(id => document.getElementById(id));
+  const setActive = (id) => {
+    links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+  };
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) setActive(e.target.id); });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  sections.forEach(s => s && io.observe(s));
+
+  // Image fallback — if a background image fails, mark with striped placeholder
+  document.querySelectorAll('[style*="background-image:url"]').forEach(el => {
+    const m = el.getAttribute('style').match(/url\(['"]?([^'")]+)['"]?\)/);
+    if (!m) return;
+    const img = new Image();
+    img.onerror = () => el.classList.add('ph-fallback');
+    img.src = m[1];
+  });
+</script>
+
+</body>
+</html>
